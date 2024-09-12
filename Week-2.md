@@ -23,13 +23,7 @@
 ### Highway driving
 The AV could be driving on the leftmost lane of the highway, when an emergency vehicle comes along prompting the AV to move over. There could be other AVs in the righthand lane that communicate through V2V with our AV to create space to merge.
 
-### What is the setting going to be?
-* Highway driving
-    * With other traffic (no pedestrians)
-    * Nonverbal communication
-        * Changing speed (when someone wants to merge, for example)
-        * Blinkers, high beams
-        * 
-* City driving
-    * With other traffic, including pedestrians
-    * More nonverbal communication
+To interplay with human drivers, nonverbal communication could be employed such as changing colors, using blinkers/high beam.
+
+### City driving
+There is mixed traffic in the city, with pedestrians as well. Due to the lower driving speeds and close proximity to other road users, nonverbal communication becomes a lot more important. As an example, the text sign on the outside of the car can be employed.
