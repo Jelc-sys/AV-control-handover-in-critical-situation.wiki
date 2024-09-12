@@ -13,6 +13,7 @@
     * Emergency vehicle communicates with AV through V2V ahead of time, so car tells you to pull over
 * Occupant is disabled (falls asleep, faints)
 
+
 ### Figure out ways for AV to signal to human to take over
 * Auditory: Figure out how to play sounds in the simulator
 * Visual: How to change colors inside the car, perhaps add the external sign to the inside of the car as well
