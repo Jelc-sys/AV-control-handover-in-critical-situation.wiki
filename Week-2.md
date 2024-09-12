@@ -18,7 +18,7 @@
 * Auditory: Figure out how to play sounds in the simulator
 * Visual: How to change colors inside the car, perhaps add the external sign to the inside of the car as well
 
-## Driving settings
+## Driving scenarios
 
 ### Highway driving
 The AV could be driving on the leftmost lane of the highway, when an emergency vehicle comes along prompting the AV to move over. There could be other AVs in the righthand lane that communicate through V2V with our AV to create space to merge.
