@@ -18,17 +18,10 @@
 * Auditory: Figure out how to play sounds in the simulator
 * Visual: How to change colors inside the car, perhaps add the external sign to the inside of the car as well
 
-
-
-o	Start by getting the car to drive itself, at some point change to manual driving mode
--	How to make scenario in the environment?
-o	Construction work
-o	Narrow road
-o	Emergency vehicles
-    
-	Emergency vehicle communicates with AV through V2V ahead of time, so car tells you to pull over. If you don’t -> AV takes over
--	Figure out ways for car to signal to human to take over
-o	Auditory, visual
-	How to play sounds in the simulator
-	How to change colors, add text bar inside the car
-	
+### What is the setting going to be?
+* Highway driving
+    * With other traffic (no pedestrians)
+    * Nonverbal communication
+* City driving
+    * With other traffic, including pedestrians
+    * More nonverbal communication
