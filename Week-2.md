@@ -1,0 +1,17 @@
+# Meeting 12-9-2024
+
+## Ideas for the AV experience
+* Add color filter to simulate color blindness -> Make auditory signals widely useful
+> In difficult scenario, AV will hand over control to driver
+-	In difficult scenario, AV will hand over control to driver
+o	Start by getting the car to drive itself, at some point change to manual driving mode
+-	How to make scenario in the environment?
+o	Construction work
+o	Narrow road
+o	Emergency vehicles
+	Emergency vehicle communicates with AV through V2V ahead of time, so car tells you to pull over. If you don’t -> AV takes over
+-	Figure out ways for car to signal to human to take over
+o	Auditory, visual
+	How to play sounds in the simulator
+	How to change colors, add text bar inside the car
+	
