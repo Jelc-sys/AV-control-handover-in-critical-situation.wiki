@@ -7,7 +7,7 @@
 * The same thing could occur the other way around, where control is taken by the AV in a dangerous situation.
 
 * How to simulate the difficult situation?
-* * Construction work on the road
+ * Construction work on the road
 ** An unknown or narrow road
 ** Emergency vehicles
 *** Emergency 
