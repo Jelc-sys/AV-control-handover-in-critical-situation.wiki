@@ -1,9 +1,17 @@
 # Meeting 12-9-2024
 
 ## Ideas for the AV experience
-* Add color filter to simulate color blindness -> Make auditory signals widely useful
-> In difficult scenario, AV will hand over control to driver
--	In difficult scenario, AV will hand over control to driver
+* Add color filter to simulate color blindness to make auditory signals widely useful
+* Simulate a difficult situation for the AV to navigate, so that it must hand over control to the occupant of the car.
+* The occupant could also choose to overrule the autopilot.
+* The same thing could occur the other way around, where control is taken by the AV in a dangerous situation.
+
+* How to simulate the difficult situation?
+* * Construction work on the road
+** An unknown or narrow road
+** Emergency vehicles
+*** Emergency 
+
 o	Start by getting the car to drive itself, at some point change to manual driving mode
 -	How to make scenario in the environment?
 o	Construction work
