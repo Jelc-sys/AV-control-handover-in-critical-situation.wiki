@@ -1,2 +1,2 @@
-# Jelco
-## I got familiar with adding waypoints to Unity.
+### Jelco
+* I got familiar with adding waypoints to Unity.
