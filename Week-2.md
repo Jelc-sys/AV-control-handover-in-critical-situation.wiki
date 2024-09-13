@@ -18,8 +18,8 @@
 * 1. Auditory: Play an alarming sound to signal the occupant
 * 2. Visual: Show a textbox in the visual field of the occupant displaying a text such as 'Please take over control' or 'Take over control now'
 * 3. Visual: Flashing a light in the visual field of the occupant of the car
-* (4. Auditory: Have a voice speaking to the occupant informing to take over, such as 'Please take over control')
-* (5. Visual: Display graphics in the textbox inside the visual field of the occupant)
+* (iv. Auditory: Have a voice speaking to the occupant informing to take over, such as 'Please take over control')
+* (v. Visual: Display graphics in the textbox inside the visual field of the occupant)
 
 ## Possible driving contexts
 
