@@ -1,0 +1,20 @@
+# Meeting 19-9-2024
+- We could make our experience like an experiment (log a keypress for example)
+    - Does it feel safe to cross?
+    - Also record a baseline, so you can indicate whether something is statistically significant
+    - Idea: Press a key when you feel nervous (as the emergency vehicle is coming by)
+
+- Change the interior of the car to make it more human-centered
+- Humans have limited cognitive ability, so when distracted we must draw their attention ahead of time
+- US/EU focuses on vehicle 'heritage', AV cannot differ too much from current cars. China does take bigger leaps in changes.
+
+- Idea: Implement platooning: Copy many cars and have them follow each other. This is to improve traffic flow and reduce emissions.
+    - Point: What if the AV is manually overridden and the driver stops? How does the rest of the platoon stop?
+    - This is a problem to tackle for programming, but will also be a problem in real life when platooning becomes reality.
+
+- Will the AV be in an evolutionary or revolutionary scenario? What will the environment look like:
+    - Evolutionary:
+        - Steering wheel in place
+        - A lot of driver feedback, as AV is not yet fully autonomous (big screen on dashboard, ADAS etc.)
+        - There will be non-autonomous drivers on the road mixing with AVs.
+        - Road signage in place to assist manual drivers, as well as traffic calming measures
