@@ -1,5 +1,5 @@
 # Meeting 19-9-2024 notes
-## Present: Luca and Jelco
+### Present: Luca and Jelco
 - We could make our experience like an experiment (log a keypress for example)
     - Does it feel safe to cross?
     - Also record a baseline, so you can indicate whether something is statistically significant
