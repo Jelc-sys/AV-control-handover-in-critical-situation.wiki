@@ -32,3 +32,8 @@
 - Can we implement the idea of SLAM being present in the simulation? How to let the experiencer know?
     - Show map on the dashboard with outlines of environment (like Tesla does now)
     - Add AV infrastructure to the map (communication poles, LIDAR and radar on car)
+
+- Perhaps use XBOX controller to also implement haptic feedback
+
+### AP's
+- 
