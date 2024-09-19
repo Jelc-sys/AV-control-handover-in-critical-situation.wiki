@@ -1,4 +1,5 @@
 # Meeting 12-9-2024
+### Present: Everyone
 
 ## Ideas for the AV experience (brainstorm)
 * Add color filter to simulate color blindness to make auditory signals widely useful
