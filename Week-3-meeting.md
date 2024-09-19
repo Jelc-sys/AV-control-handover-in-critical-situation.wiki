@@ -35,5 +35,11 @@
 
 - Perhaps use XBOX controller to also implement haptic feedback
 
+- Situation for handover:
+    - There has been an accident on the road, there is also an emergency vehicle coming -> Car hands over control
+    - Could already give heads up far ahead that there is an accident -> Put away whatever you're doing and pay attention
+    - When the car gets to the accident, an emergency vehicle approaches and the car opts to give you back control
+        - If you don't respond within 10 seconds, the car will pull over
+
 ### AP's
 - 
