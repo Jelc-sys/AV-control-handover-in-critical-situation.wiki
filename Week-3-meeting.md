@@ -1,4 +1,5 @@
-# Meeting 19-9-2024
+# Meeting 19-9-2024 notes
+## Present: Luca and Jelco
 - We could make our experience like an experiment (log a keypress for example)
     - Does it feel safe to cross?
     - Also record a baseline, so you can indicate whether something is statistically significant
@@ -18,3 +19,16 @@
         - A lot of driver feedback, as AV is not yet fully autonomous (big screen on dashboard, ADAS etc.)
         - There will be non-autonomous drivers on the road mixing with AVs.
         - Road signage in place to assist manual drivers, as well as traffic calming measures
+
+    - Revolutionary:
+        - No driver input (steering wheel, gas pedal etc.)
+        - Less driver feedback (perhaps only show waypoints, current speed etc.)
+        - Only AVs, so less complex implementation
+        - Less signage and no traffic calming measures (roundabouts, speed bumps)
+        - Cityscape is changed - less parking spaces, so more room for greenery etc.
+ 
+- In a revolutionary scenario, what if the car has no more windows etc. because it's too heavy? Then people would wear AR goggles to simulate being able to see outside, whilst sitting in the dark metal box that is now the car.
+
+- Can we implement the idea of SLAM being present in the simulation? How to let the experiencer know?
+    - Show map on the dashboard with outlines of environment (like Tesla does now)
+    - Add AV infrastructure to the map (communication poles, LIDAR and radar on car)
