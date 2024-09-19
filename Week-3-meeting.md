@@ -42,4 +42,12 @@
         - If you don't respond within 10 seconds, the car will pull over
 
 ### AP's
--
+* Getting an AV to stop when another vehicle is ahead - Luca
+* Pedestrian and driver press button when you feel trust - Luca
+* Add a 'Tesla-style' screen for evolutionary interior - Luca
+* Haptic feedback implementation for the driver - Jelco
+* Handover process - Jelco
+* Emergency override - Jelco
+* Car interior change - Marthe
+* Implement visuals on the dash for warnings or to indicate handover (such as timer) - Luca
+* Environment - accident up ahead and the emergency vehicle approaches - Marthe
