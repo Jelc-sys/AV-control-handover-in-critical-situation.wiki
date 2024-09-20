@@ -1,0 +1,1 @@
+Progress made in week 3:
