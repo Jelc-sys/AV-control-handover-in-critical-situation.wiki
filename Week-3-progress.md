@@ -1,1 +1,3 @@
 By the end of week 3 we made the following progress.
+* we refined our scenario in more details. The AV will be driving into a street where there has been an accident. The car will signal the occupant that an accident occurred on the road so that the occupant is aware of the situation and of the possibility to have to take over control. Next, an emergency vehicle will pull up as well. This is the sign for the AV to cue to the occupant to take over control because of an unexpected situation which the car does not know how to handle. There will be a timeslot in which the occupant must react to the cue, otherwise the AV pulls over to the side and stops.
+
