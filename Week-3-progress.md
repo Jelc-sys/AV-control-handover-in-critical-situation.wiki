@@ -3,5 +3,8 @@ We refined our scenario in more details. The AV will be driving into a street wh
 
 In the environment, the following changes were made:
 * We figured out how to paste an icon on the dashboard of the occupant in the AV. This could serve as a visual cue for the take over procedure
-* we figured out how to make the interior of the car more 
+* we figured out how to make the interior of the car more evolutionary by implementing a 'Tesla-like' screen next to the steering wheel.
+* we figured out how to make the AV collide with another car and making it stop as a result of the collision
+* still trying to figure out how to implement a flashing light as another cue the car could provide
+* still trying to figure out how to create interactions between road users 
 
