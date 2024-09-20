@@ -1,1 +1,1 @@
-Progress made in week 3:
+By the end of week 3 we made the following progress.
