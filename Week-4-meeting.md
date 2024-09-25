@@ -1,3 +1,4 @@
-25/9
-Present during the meeting:
+25/9 Present during the meeting: Luca and Marthe
+
+
 
