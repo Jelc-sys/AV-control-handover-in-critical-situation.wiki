@@ -28,3 +28,8 @@ go through the chapters/topics in the book and write down/discuss what we implem
 
 
 For every aspect, come up with an example and incorporate the practical aspect into unity.
+
+##To do's:
+for the chapters in the book, go through every lecture and relate it to our scenario - Marthe
+Luca: look into hand over in terms of changing an AV car into a driver car, try looking into how waypoints trigger certain actions (need to think about how the car will stop), possible merge it with the countdown (for handing over control).
+Jelco: looks further into how to hand over control from AV to manual/driver (changing script), implementing game controller for vibrations, Look into the scenario building in terms of waypoints and setting up the route for the AV (make the car move).
