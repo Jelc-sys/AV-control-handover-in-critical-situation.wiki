@@ -1,4 +1,5 @@
-# 25/9 Present during the meeting: Luca and Marthe, Jelco (online)
+#Meeting week 4 notes (25/9)
+### Present during the meeting: Luca and Marthe, Jelco (online)
 
 We tried working on creating an accident situation with a car upside down to indicate an accident happened, and planning a route for the AV. Also, adding more agents to the environment to 
 
