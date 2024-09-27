@@ -20,10 +20,10 @@
 2. Analyze a driving task in terms of perceptual, attentional, environmental, and societal processes.
 --> what do humans need to do when driving and what does society think about it?
 * perception: what is your position as a traffic participant and how you engage with other road users, so split between av and passenger part.
-perceptual is being aware of your world around you, what sensory information is coming in from around you
-* attention: is where your are focussing on and what you are doing. how you focus/filter the incoming sensory information.
-* environmental: external factors like other road users communicating with you, weather conditions, road properties, traffic information (density)
-* societal: about acceptance and trust of AVs; how does our scenario play into this. Ethical issues as well.
+perceptual is being aware of your world around you, what sensory information is coming in from around you; especially visual (road signs, traffic lights, lane markings, other road users, etc.) and auditory (horns, sirens, etc.) information in this specific context.
+* attention: is where your are focussing on and what you are doing. how you focus/filter the incoming sensory information (selective vs divided attention).
+* environmental: external factors like other road users communicating with you, weather conditions, road properties, traffic information (density), etc.
+* societal: about acceptance and trust of AVs; how does our scenario play into this. Ethical issues as well. Expectations/regulations/norms influencing driving behavior and interaction. The example mentioned below belongs here, where signalling something could mean different things in different cultures, so this should be taken into account.
 
 * everything that is intuitive to do for a human is extremely hard for AVs because you cannot program intuition.
 cultural aspects as well, like flashing your lights, how does a car interpret this, that is very hard. for example in case of when you are signalling for right of way, it could also mean you are angry at another road user. we can think about a way to implement this.
