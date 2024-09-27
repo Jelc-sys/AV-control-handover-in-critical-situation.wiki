@@ -1,5 +1,5 @@
 ### Part 1: Man and machine
-- user-centered design (?)
+- User-centered design (?)
 - Automated driving in its social, historical and cultural contexts
 - Why ethics matter
 - Implementable ethics for AVs
