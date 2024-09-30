@@ -11,7 +11,7 @@
 - New mobility concepts; changing mobility needs (carsharing/ridesharing), and impact of AVs on carsharing (valet parking, vehicle-on-demand, full automation)
 - Deployment scenarios; improving safety, efficiency, extended mobility, comfort and convenienve, evolutionary vs revolutionary vs transformative scenarios, technical challenges
 - Autonomous driving and urban land use; regenerative/intelligent city, hypermobile city, endless city, autonomous private cars vs autonomous taxis as PT (vehicle-on-demand)
-- Automated driving from demand modeling perspective; 
+- Automated driving from demand modeling perspective; choice of transport mode (socio-economic, cultural, spatial, transport availability, convenience, safety, social acceptance), Interstate Pilot, Valet parking, integrating AVs challenges, 
 - Effects on the Vehicle concept; 
 - Implementation of AMODs; 
 
