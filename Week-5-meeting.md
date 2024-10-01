@@ -1,1 +1,3 @@
-### Notes week 5
+# Notes week 5
+
+## Present: everyone
