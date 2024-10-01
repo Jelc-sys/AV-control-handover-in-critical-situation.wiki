@@ -29,6 +29,6 @@ Include reasoning of mental models and activities to do while being in AV.
 
 ## To do's:
 * Luca: look into implementing different visual/auditory cues also with the controller (vibrations?), possibly also look into reverse handover (?)
-* Marthe: start building presentation for demo day with theory
+* Marthe: start building presentation for demo day with theory, come up with a survey for after the experience; a thanks from the car for cooperating with the AV and giving the feedback about the behavior to take into account for improving the car's behavior
 * Jelco: in manual handover trigger: add countdown and breaking at the same time, and after the countdown do the actual handover of control (5 or 10 seconds?), & fix that the AV stops in front of the accident car to not crash into it
 * Add a crowd in Unity
