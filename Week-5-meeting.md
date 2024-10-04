@@ -1,4 +1,4 @@
-# Notes meeting week 5 (1-10-2024); including notes from tutorial on Friday
+# Notes meeting week 5 (1-10-2024); including notes from tutorial on Friday (feedback from Marieke)
 
 ## Present: everyone
 
