@@ -38,3 +38,6 @@ Include reasoning of mental models and activities to do while being in AV.
 * Perhaps take into account that the car can signal to the passenger that they are entering a zone where perhaps more pedestrians are crossing the streets, so the car indicates that the occupant should monitor more/pay more attention because the car can get into a critical situation and then the passenger is prepared.
 * visual combined with auditory/tactile cues is stronger
 * include something about unexpected surprises (?)
+
+### Progress in tutorial Friday: 
+We managed to connect an external controller to the computer and drive with the controller. This can also vibrate, so this can be included as one cue to signal attention to hand over control
