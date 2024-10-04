@@ -32,6 +32,7 @@ Include reasoning of mental models and activities to do while being in AV.
 * Marthe: start building presentation for demo day with theory (see separate wiki page for the link), come up with a survey for after the experience; a thanks from the car for cooperating with the AV and giving the feedback about the behavior to take into account for improving the car's behavior
 * Jelco: in manual handover trigger: add countdown and breaking at the same time, and after the countdown do the actual handover of control (5 or 10 seconds?), & fix that the AV stops in front of the accident car to not crash into it
 * Add a crowd in Unity
+* include papers from Marieke Martens and Pavlo Bazilinskyy for supporting in theory
 
 ## Feedback from Marieke (friday):
 * Perhaps take into account that the car can signal to the passenger that they are entering a zone where perhaps more pedestrians are crossing the streets, so the car indicates that the occupant should monitor more/pay more attention because the car can get into a critical situation and then the passenger is prepared.
