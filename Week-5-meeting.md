@@ -1,4 +1,4 @@
-# Notes meeting week 5 (1-10-2024)
+# Notes meeting week 5 (1-10-2024); including notes from tutorial on Friday
 
 ## Present: everyone
 
@@ -20,7 +20,7 @@ Include reasoning of mental models and activities to do while being in AV.
 
 * Implement the options for visual cues for the handover, as well as auditory cues (the different options)
 
-* Add a crowd (group of 'ramptoeristen') the car has to pass, but the AV has to pass too close to the pedestrians and has to cross to the other side of the road, so hands over control so the car won't harm people; minimize harm. in such situations, the car should hand over control (regulations/legislation) because it is a critical situation; managed by the city's regulation.
+* Add a crowd (group of 'ramptoeristen') the car has to pass, but the AV has to pass too close to the pedestrians and has to cross to the other side of the road, so hands over control so the car won't harm people; minimize harm. in such situations, the car should hand over control (regulations/legislation) because it is a critical situation; managed by the city's regulation. When entering the accident zone with the crowd, the car doesn't know what to do or where to go; signals to hand over control (or tries to move around?)
 
 ### Preparations for demo day:
 * Have the VR scenario ready
@@ -32,3 +32,8 @@ Include reasoning of mental models and activities to do while being in AV.
 * Marthe: start building presentation for demo day with theory (see separate wiki page for the link), come up with a survey for after the experience; a thanks from the car for cooperating with the AV and giving the feedback about the behavior to take into account for improving the car's behavior
 * Jelco: in manual handover trigger: add countdown and breaking at the same time, and after the countdown do the actual handover of control (5 or 10 seconds?), & fix that the AV stops in front of the accident car to not crash into it
 * Add a crowd in Unity
+
+## Feedback from Marieke (friday):
+* Perhaps take into account that the car can signal to the passenger that they are entering a zone where perhaps more pedestrians are crossing the streets, so the car indicates that the occupant should monitor more/pay more attention because the car can get into a critical situation and then the passenger is prepared.
+* visual combined with auditory/tactile cues is stronger
+* include something about unexpected surprises (?)
