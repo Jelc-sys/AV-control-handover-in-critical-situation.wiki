@@ -29,3 +29,8 @@
 ## Feedback Pavlo:
 We can record some input of the participant. Or add an element in which you collect data from them, give them instructions to e.g. press a button and show the results in a graph afterwards. for example between the cues and whether you feel safe. We can test the relation between the cues and reaction time of taking over control.
 Which cue is causing which reaction time (in the script); we need to pay attention to this because it is all in 1 script now.
+
+## For next meeting:
+* Add 'going round a corner' + V2X image - Luca
+* Add a policeman - Luca
+* Other things from last meeting - Jelco
