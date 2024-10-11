@@ -27,4 +27,4 @@
     * Highlight that data is not being stored
 
 * Feedback Pavlo:
-We can record some input of the participant. Or add an element in which you collect data from them, give them instructions to e.g. press a button and show the results in a graph afterwards. for example between the cues and whether you feel safe.
+We can record some input of the participant. Or add an element in which you collect data from them, give them instructions to e.g. press a button and show the results in a graph afterwards. for example between the cues and whether you feel safe. We can test the relation between the cues and reaction time of taking over control.
