@@ -7,6 +7,7 @@
 
 * V2X implementation
     * AV already knew beforehand that there was an accident
+        * Car approaches from around the corner, notifies passenger before even seeing the accident
         * Add notification to screen
     * AV turns on the heating in your house before you arrive (also tells you ofc.)
 
@@ -15,4 +16,14 @@
 
 * Indicate that we are pulling into a parking spot at the end
     * Make it a proper parking spot? Add a parking sign?
+
+
+## Legislation
+* Add legislative element
+    * AV specifies that passenger is responsible for paying attention during execution of procedure, and thus liable in case of accident
+    * Show a warning regarding capabilities of the AV
+
+* Address public concerns
+    * Highlight that data is not being stored
+
 
