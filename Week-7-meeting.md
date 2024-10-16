@@ -5,3 +5,13 @@
 ### Updates so far:
 * Unity
 > 
+
+
+## APs
+* Add reaction time description for each cue (so you know which time belongs to which cue) - Luca
+    * Breathing light (constantly happening)
+    * Auditory cue (moments before takeover)
+    * Haptic cue (moments before takeover)
+
+* Add music from week 6 - Jelco
+* Finish presentation
