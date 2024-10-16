@@ -43,3 +43,4 @@ So total demo time = 8 x 1 min + 2 min survey + 5 min presentation = 15 mins.
     * Do extensive debrief with motivations behind choices and our expectations
         * Also mention other experience and what we will do with results
     * Reflection!!!!!!!!!!!!!!!
+* Record situations (coming Friday)
