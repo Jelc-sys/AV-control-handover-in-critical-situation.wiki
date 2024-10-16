@@ -4,3 +4,5 @@ Similarly, once in public operation, users should have the option of giving feed
 forwarding queries to the operator of the system. And because this is a new transportation
 system, user evaluations are of great importance. Therefore it is important that users know
 who they can contact to voice their opinions.
+
+our design choices (screen, nos teering wheel), could raise trust
