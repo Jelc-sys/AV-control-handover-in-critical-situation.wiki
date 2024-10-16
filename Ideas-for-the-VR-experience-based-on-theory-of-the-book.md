@@ -6,3 +6,6 @@ system, user evaluations are of great importance. Therefore it is important that
 who they can contact to voice their opinions.
 
 our design choices (screen, nos teering wheel), could raise trust
+
+It seems that the “character” of a vehicle is
+an important factor in provoking a positive public reaction towards vehicle automation.
