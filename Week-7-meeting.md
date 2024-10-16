@@ -1,3 +1,6 @@
 ## Meeting week 7
 ### Date: 16/10
-### Present: 
+### Present: everyone
+
+### Updates so far:
+* 
