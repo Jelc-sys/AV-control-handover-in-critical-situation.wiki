@@ -55,6 +55,7 @@ So total demo time = 8 x 1 min + 2 min survey + 5 min presentation = 15 mins.
 
 ## APs
 * Add reaction time description for each cue combination (so you know which time belongs to which cue) - Luca
+* Modify situations as required - Luca
 * Add music and voice talking to you - Jelco
     * Continuous feedback during automated maneuver
         * In case I crash you are responsible so pay attention pls
