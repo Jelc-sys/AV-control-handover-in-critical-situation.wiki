@@ -6,7 +6,7 @@
 * Unity
     * Breathing light works on Jelco's laptop, but not on Luca's.
 
-* Scenarios we are going to test for takeover
+* Scenarios we are going to test for takeover (test reaction time)
     * No breathing + visual
     * No breathing + visual + auditory
     * No breathing + visual + auditory + haptic
