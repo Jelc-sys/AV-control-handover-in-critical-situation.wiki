@@ -4,7 +4,7 @@
 
 ### Updates so far:
 * Unity
-> Breathing light works on Jelco's laptop, but not on Luca's.
+    * Breathing light works on Jelco's laptop, but not on Luca's.
 
 
 ## APs
