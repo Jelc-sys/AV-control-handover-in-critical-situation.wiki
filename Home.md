@@ -24,8 +24,8 @@ A total of 8 experiments have been defined based on combinations of the communic
 | MSD | 2 | Visual, verbal |
 | MSD | 3 | Visual, verbal, haptic |
 | MSD | 4 | Breathing + Visual |
-| MSD | 2 | Breathing + Visual, verbal |
-| MSD | 3 | Breathing + Visual, verbal, haptic |
+| MSD | 5 | Breathing + Visual, verbal |
+| MSD | 6 | Breathing + Visual, verbal, haptic |
 
 In the pages labelled per week in the tree on the right, you can find meeting notes and progress notes written by the members of group 5.
 
