@@ -4,6 +4,7 @@ Below, you can find the experience description.
  
 ![image](https://github.com/user-attachments/assets/7e43f596-ac32-417b-bb59-acf519d04092)
 
+### Experience description
 The experience created by group 5 revolves around a crash scene within a city, where a self-driving vehicle has to navigate around the crash. Two main self-driving scenarios are considered:
 - The AV fully autonomously navigates around the crash (FSD)
 - The AV stops before entering the crash site and requests a handover (MSD)
