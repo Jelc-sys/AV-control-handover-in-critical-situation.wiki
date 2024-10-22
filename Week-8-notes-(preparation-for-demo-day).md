@@ -1,5 +1,7 @@
 ## Final things to do
 - Implement all scenario scripts correctly
+- Remove UI buttons
+    - In HMIManager: Comment out for-loop
 - Export experiment definitions
 - Record experiment definitions
 - Make wiki home page
