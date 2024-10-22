@@ -9,7 +9,7 @@ The experience created by group 5 revolves around a crash scene within a city, w
 - The AV stops before entering the crash site and requests a handover
 
 By considering these two main scenarios, various aspects of the interaction between AVs and humans can be considered:
-- The effect of AV feedback 
+- The effect of AV communication forms on human comfort
 
 In the pages labelled per week in the tree on the right, you can find meeting notes and progress notes written by the members of group 5.
 
