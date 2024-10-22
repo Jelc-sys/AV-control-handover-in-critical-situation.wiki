@@ -1,6 +1,6 @@
 This is the wiki for the experience made by group 5 for the course 0HM310 - Automotive Societal Factors 2024.
 
-Below, you can find the experience description.
+Below, you can start by reading the experience description, as well as other information about the self-driving experience.
  
 ![image](https://github.com/user-attachments/assets/7e43f596-ac32-417b-bb59-acf519d04092)
 
