@@ -22,7 +22,7 @@ A total of 8 experiments have been defined based on combinations of the communic
 | Scenario | Number | Communication forms |
 | ------------- | ------------- | ------------- |
 | FSD | 1 | Visual |
-| FSD | 2 | Visual, verbal |
+| FSD | 2 | Visual, verbal, haptic |
 | MSD | 1 | Visual |
 | MSD | 2 | Visual, verbal |
 | MSD | 3 | Visual, verbal, haptic |
