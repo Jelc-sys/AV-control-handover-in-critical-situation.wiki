@@ -29,6 +29,8 @@ A total of 8 experiments have been defined based on combinations of the communic
 | MSD | 4 | Breathing + Visual |
 | MSD | 5 | Breathing + Visual, verbal |
 | MSD | 6 | Breathing + Visual, verbal, haptic |
+
+
 The combination of cues can be argued to be beneficial for reaction times and situational awareness, as also described by Lu et al. (2019) (https://doi.org/10.1016/j.trf.2019.03.018).
 
 ### Assessment
